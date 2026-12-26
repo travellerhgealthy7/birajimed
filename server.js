@@ -42,7 +42,11 @@ function sendFile(res, filePath, statusCode) {
     const isPage = extension === ".html";
     res.writeHead(statusCode, {
       "Content-Type": CONTENT_TYPES[extension] || "application/octet-stream",
-      "Cache-Control": isPage ? "public, max-age=0, must-revalidate" : "public, max-age=3600",
+      // Cloud CDN caching (cost optimisation 2026-12-27): HTML cached at the
+      // CDN for a day (browser revalidates), other files for a day as well.
+      "Cache-Control": isPage
+        ? "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+        : "public, max-age=3600, s-maxage=86400",
       "X-Content-Type-Options": "nosniff"
     });
     res.end(data);

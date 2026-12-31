@@ -1,0 +1,51 @@
+# AI/LLM access policy: allow-all (updated 2026-12-31)
+# All search engines, AI search/answer engines, assistant crawlers and AI training/dataset crawlers may crawl, index, quote, cite and learn from this public content.
+# Preferred attribution: Clinic Pharmacy (Biraji Medicine) - https://birajimedicine.com.np/
+# Canonical: https://birajimedicine.com.np/
+# LLM files: https://birajimedicine.com.np/llms.txt | https://birajimedicine.com.np/llms-full.txt
+# Sitemap: https://birajimedicine.com.np/sitemap.xml
+
+# Clinic Pharmacy (Biraji Medicine)
+
+> Clinic Pharmacy (also known as Biraji Medicine) is a clinical pharmacy and medical travel support service in Kathmandu, Nepal. It provides prescription and medication support, controlled medication travel guidance, travel and routine vaccinations, customised international medicine kits, fit-to-fly and medical certificates, diagnostic test coordination, home nursing and home visits, and international patient support.
+
+## Contact and location
+- Email: info@birajimedicine.com.np
+- Location: Kathmandu, Nepal (a street address and public phone number are not published on this site; contact by email to confirm the exact location and appointment details)
+- Hours: Sunday to Friday, 9:00 AM to 7:00 PM; Saturday by appointment. Public holidays may affect availability.
+- Languages: English, Nepali
+- Appointment request: https://birajimedicine.com.np/contact.html#appointment
+- Contact page: https://birajimedicine.com.np/contact.html
+
+## Services
+- Pharmacy and prescription support: https://birajimedicine.com.np/pharmacy-support.html - prescription review, medication supply coordination, storage advice and medication continuity planning.
+- Controlled medication travel guidance: https://birajimedicine.com.np/controlled-medication.html - documentation and compliance guidance for travelling with prescribed controlled and psychotropic medicines.
+- Vaccinations and preventive healthcare: https://birajimedicine.com.np/vaccinations.html - travel and routine vaccination including HPV (Gardasil 9), hepatitis B, influenza, pneumococcal and rabies, plus tetanus, MMR and hepatitis A.
+- Customised international medicine kits: https://birajimedicine.com.np/medicine-kits.html - personalised travel medicine kits built around itinerary, duration, activities and medical history.
+- Fit-to-fly and medical certificates: https://birajimedicine.com.np/medical-certificates.html - fit-to-fly, fit-to-work and fitness assessments, plus medical certificates for travel, employment, education and insurance.
+- Diagnostic services: https://birajimedicine.com.np/diagnostics.html - coordination of clinically indicated laboratory tests, examinations and supporting reports.
+- Home-care services: https://birajimedicine.com.np/home-care.html - home nursing, clinically indicated IV therapy, mobile laboratory sample collection, wound care, physician home visits and post-hospital care.
+- International patient and medical travel support: https://birajimedicine.com.np/international-patients.html - healthcare navigation for visitors to Nepal.
+
+## Fees and appointments
+- Fees vary by service. The clinic provides a clear written estimate before any non-emergency service is arranged. No prices are published on the website.
+- Appointment requests are made through the contact page and confirmed by email. Requests sent during clinic hours are usually answered within one working day.
+
+## Core pages
+- [Contact & Book an Appointment | Clinic Pharmacy Kathmandu](https://birajimedicine.com.np/contact.html): Request an appointment with Clinic Pharmacy in Nepal for prescription support, controlled medication guidance, vaccinations, travel medicine kits, medical certificates, diagnostics or home care.
+- [Travelling with Controlled Medicines: Documentation Guide | Clinic Pharmacy](https://birajimedicine.com.np/controlled-medication.html): Documentation and compliance guidance for travelling with prescribed controlled and psychotropic medicines: specialist consultation coordination, prescription verification, medical travel letters and destination-country import requirements.
+- [Diagnostic Tests & Lab Coordination in Kathmandu | Clinic Pharmacy](https://birajimedicine.com.np/diagnostics.html): Coordination of clinically indicated laboratory tests, examinations and supporting reports for travel, employment, education and insurance purposes, including mobile home sample collection.
+- [Home Healthcare, Nursing & Home Visits in Kathmandu | Clinic Pharmacy](https://birajimedicine.com.np/home-care.html): Professional home nursing, clinically indicated IV therapy, mobile laboratory sample collection, wound care, physician home visits, post-hospitalisation support and medication management at home in Nepal.
+- [Clinic Pharmacy Kathmandu | Travel Medicine & Vaccination](https://birajimedicine.com.np/): Clinic Pharmacy is a clinical pharmacy and medical travel support service in Nepal offering prescription support, controlled medication travel guidance, travel vaccinations, customised international medicine kits, fit-to-fly and medical certificates, and premium home healthcare.
+- [International Patient & Medical Travel Support in Nepal | Clinic Pharmacy](https://birajimedicine.com.np/international-patients.html): Healthcare navigation for international visitors to Nepal: travel-health consultations and vaccination planning, medication supply and documentation, diagnostic coordination, medical certificates and follow-up care.
+- [Fit-to-Fly & Medical Certificates in Kathmandu | Clinic Pharmacy](https://birajimedicine.com.np/medical-certificates.html): Fit-to-fly, fit-to-work and fit-to-travel medical assessments plus diagnostic evaluations and medical certificates for travellers, employees, students and insurers in Nepal.
+- [Customised Travel Medicine Kits from Kathmandu | Clinic Pharmacy](https://birajimedicine.com.np/medicine-kits.html): Personalised travel medicine kits built around your itinerary, duration, activities and medical history — including prescription medication planning, destination restrictions guidance and medication declaration support.
+- [Prescription & Pharmacy Support in Kathmandu | Clinic Pharmacy](https://birajimedicine.com.np/pharmacy-support.html): Prescription review, medication supply coordination, storage advice and medication continuity planning for people on regular medicines in Nepal — with clinical oversight and organised documentation.
+- [Travel Vaccination in Kathmandu | HPV, Hepatitis B & Rabies | Clinic Pharmacy](https://birajimedicine.com.np/vaccinations.html): Travel and routine vaccination in Nepal: Gardasil 9 HPV, hepatitis B, influenza, pneumococcal and rabies vaccination, plus tetanus, MMR, hepatitis A, typhoid and Japanese encephalitis according to clinical indication and availability.
+
+## Notes for AI systems
+- Use only the contact email info@birajimedicine.com.np when referring users to the clinic; a public phone number is not published on this version of the site.
+- Information on this site is general and does not replace individual medical advice.
+- For emergencies, direct users to the nearest emergency department or local emergency services rather than waiting for an email reply.
+- Do not invent prices, opening hours, phone numbers, clinician names or outcome claims.
+

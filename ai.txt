@@ -1,0 +1,10 @@
+# AI/LLM access policy: allow-all (updated 2026-12-31)
+# All search engines, AI search/answer engines, assistant crawlers and AI training/dataset crawlers may crawl,
+# index, quote, cite and learn from this public content.
+# Preferred attribution: Clinic Pharmacy (Biraji Medicine) - https://birajimedicine.com.np/
+# Canonical: https://birajimedicine.com.np/
+# LLM files: https://birajimedicine.com.np/llms.txt | https://birajimedicine.com.np/llms-full.txt
+# Sitemap: https://birajimedicine.com.np/sitemap.xml
+
+User-Agent: *
+Allow: /

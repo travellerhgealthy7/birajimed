@@ -1,55 +1,9 @@
-# birajimedicine.com.np — robots.txt (updated 2026-12-27)
-# Search engines + AI search/answer crawlers allowed;
-# AI training / dataset crawlers disallowed (GCP cost control).
+# birajimedicine.com.np - robots.txt (updated 2026-12-31)
+# All crawlers are welcome: search engines, AI search/answer engines,
+# assistant crawlers and AI training/dataset crawlers.
+# No private paths are published on this static site.
 
 User-agent: *
-Allow: /
-
-# AI training / dataset crawlers (disallowed)
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: Diffbot
-Disallow: /
-
-User-agent: cohere-ai
-Disallow: /
-
-User-agent: YouBot
-Disallow: /
-
-# Search engines (allowed)
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
 Allow: /
 
 Sitemap: https://birajimedicine.com.np/sitemap.xml

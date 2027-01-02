@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Clinic Pharmacy — Core Stylesheet
+   Clinic Pharmacy, Core Stylesheet
    1. Tokens
    2. Reset & base
    3. Typography
@@ -18,7 +18,7 @@
 
 /* 1. Tokens ============================================================== */
 :root {
-  /* Brand — clinical teal */
+  /* Brand, clinical teal */
   --teal-950: #02211F;
   --teal-900: #04302E;
   --teal-800: #06463F;
@@ -31,7 +31,7 @@
   --teal-100: #DCF2EE;
   --teal-50:  #F1FAF8;
 
-  /* Accent — warm amber for calls to action */
+  /* Accent, warm amber for calls to action */
   --amber-600: #C77E17;
   --amber-500: #E2951F;
   --amber-400: #F0B04A;

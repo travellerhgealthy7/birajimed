@@ -1,4 +1,4 @@
-/* Clinic Pharmacy — site interactions */
+/* Clinic Pharmacy, site interactions */
 (function () {
   "use strict";
 
@@ -145,7 +145,7 @@
       var name = nameField ? nameField.value.trim() : "";
       var service = serviceField ? serviceField.value : "your request";
       var subject = encodeURIComponent(
-        "Appointment request — " + service + (name ? " — " + name : "")
+        "Appointment request, " + service + (name ? ", " + name : "")
       );
       var bodyText = encodeURIComponent(
         "Name: " + name + "\n" +
@@ -159,7 +159,7 @@
       if (status) {
         status.className = "form-status is-visible form-status--ok";
         status.textContent =
-          "Thank you — your request for \"" + service + "\" has been prepared. " +
+          "Thank you, your request for \"" + service + "\" has been prepared. " +
           "Your email app will open with the details so you can send them to our clinic team. " +
           "For urgent matters please call or WhatsApp us directly.";
       }
